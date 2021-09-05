@@ -17,7 +17,7 @@ lingkungan
 Môi trường
 
 
-A suggestion from Environment (CRYPTO:EMS) Project Team for Green Fields Lyrics as a New Version:
+A suggestion from Environment (CRYPTO:EMS) Project Team for 💞 Green Fields 👥 Lyrics as a New Version:
 
 Now there are green fields, kissed by the sun.
 Now there are valleys, where rivers keep to run.
@@ -32,7 +32,7 @@ Rewritten by Joseph Van in the cause of CLIMATE CHANGE in the period of Quaranti
 
 
 
-I Have A Dream - A Refresher Version
+💞 I Have A Dream - A Refresher Version 👥
 September 5, 2021
 Rewritten by J0seph Van
 
