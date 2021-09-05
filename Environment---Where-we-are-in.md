@@ -29,3 +29,24 @@ We are the humans who live with green fields.
 Rewritten by Joseph Van in the cause of CLIMATE CHANGE in the period of Quarantine for Covid-19.
 
 (With regards to the songwriters: Terry Gilkyson / Frank Miller / Richard Dehr)
+
+
+
+I Have A Dream - A Refresher Version
+September 5, 2021
+Rewritten by J0seph Van
+
+I have a Dream, a greener world.
+To help me cope, with anything.
+When you see the wonder, of a Climate Change
+You can on the future, anyway you do.
+
+I believe in humans
+Something good in everything I see
+I believe in humans
+And I know the time is right for me
+I'm on the Earth, a lovely place.
+...
+
+( With regards to the songwriters: Ulvaeus Bjoern K / Andersson Benny Sigvard / Mc Cluskey Howard Dean)
+
