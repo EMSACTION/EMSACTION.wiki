@@ -39,7 +39,7 @@ Rewritten by J0seph Van
 I have a Dream, a greener world.
 To help me cope, with anything.
 When you see the wonder, of a Climate Change
-You can on the future, anyway you do.
+You can own the future, anyway you do.
 
 I believe in humans
 Something good in everything I see
